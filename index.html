@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ice Cream Order Form</title>
     <link rel="stylesheet" href="css/style.css" />
+     <!-- script src= to link js  -->
+    <script src="js/custom.js" defer></script>
 </head>
 <body>
     <h1>Place your ice cream order here!</h1>
@@ -41,7 +43,6 @@
             <input type="radio" id="cup" name="container" value="cup" />
             <label for="cup">Cup</label>
         </div>
-        <br />
         <p>Toppings:</p>
         <div>
             <input type="checkbox" id="sprinkles" name="toppings" value="sprinkles" />
@@ -58,7 +59,9 @@
         <br />
         <button type="submit">Place Order</button>
     </form>
-    <!-- script src= to link js  -->
-    <script src="js/custom.js"></script>
+    <div class="hide">
+        <p>Thank you!  Your order is being prepared!</p>
+        <button type="submit">New Order</button>
+    </div>
 </body>
 </html>

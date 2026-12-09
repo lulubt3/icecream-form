@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Bubbles&display=swap');
+
+:root {
+    --purple:#4C3B4D;
+    --graypurp: #ADA8B6;
+    --coral:#A53860;
+    --mint: #61C9A8;
+    --font:"Rubik Bubbles", system-ui;
+}
+
+body {
+    background-color: var(--graypurp);
+}
+
+h1 {
+    text-align: center;
+    color: var(--coral);
+    font-family:var(--font);
+}
+
+form {
+    background-color: var(--mint);
+    padding: 2rem;
+    max-width: 400px;
+    margin: 40px auto;
+    border-radius: 10px;
+}
+
+div {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+label {
+    font-weight: bold;
+    width 130px;
+    margin-right: 1rem;
+}
+
+p {
+    /* color: var(--purple); */
+    font-weight: bold;
+    margin-right: 1rem;
+}
+
+button, 
+input[type="submit"] {
+    display: block;
+    margin: 1.5rem auto 0;
+}
+
+button {
+    padding: .5rem;
+    border-radius: 10px;
+    background-color: var(--graypurp);
+    color: var(--coral)
+}
+
+.hide {
+    display: none;
+}
+

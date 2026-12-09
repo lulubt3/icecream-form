@@ -7,6 +7,10 @@ function formSubmit(event) {
     dataObject.toppings = data.getAll("toppings");
     console.log(dataObject);
     orderForm.reset();
+
+    // event.preventDefault();
+    // orderForm.classList.add("hide");
+    // thanks.classList.remove("hide");
 }
 
 orderForm.addEventListener("submit", formSubmit);
